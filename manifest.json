@@ -1,0 +1,22 @@
+{
+  "name": "도안자이 센텀리체 분양가 견적서",
+  "short_name": "도안자이 견적서",
+  "start_url": "/doanxi-table/",
+  "scope": "/doanxi-table/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#1B365D",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
